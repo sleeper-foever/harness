@@ -1,0 +1,12 @@
+ui-onboarding:
+  welcomeNoticeVersion: 2026-08-13.1
+dsh-themes:
+  theme: system
+ui-theme:
+  preference: light
+pet:
+  visible: true
+  size: 160
+  right: 1592
+  bottom: 10
+  petId: whale-girl-refined

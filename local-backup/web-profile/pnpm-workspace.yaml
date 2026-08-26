@@ -1,0 +1,12 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+
+allowBuilds:
+  dshmarket@https://codeload.github.com/dsh-market/dsh-market/tar.gz/b18d608d9e3b42c5f4126322c2c48ccaea08faed: true
+  cloudflared: true
+  cpu-features: true
+  node-pty: true
+  ssh2: true
