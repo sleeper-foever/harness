@@ -22,20 +22,15 @@ local-backup/
 │   ├── custom-bash.mjs          Windows 兼容的 bash 工具实现
 │   ├── tool-bootstrap.mjs       首请求最小工具面引导逻辑
 │   └── NOTICE
-└── pets/                        宠物配置（dsh-market.com 下载 + 自制）
+└── pets/                        宠物配置（dsh-market.com 下载）
     ├── miku/
     │   ├── pet.json
     │   ├── dsh-market.provenance.json   来源记录（含安装源 URL）
     │   └── idle.webp
-    ├── yingbao/                 自制宠物（用户二次元插画，frames2d idle 浮动动画）
-    │   ├── pet.json
-    │   ├── frames/idle/*.webp   4 帧呼吸浮动动画
-    │   └── previews/idle.webp
-    └── whale-girl-refined/      此前启用的宠物
+    └── whale-girl-refined/      当前启用的宠物（settings.yaml petId 指向它）
         ├── pet.json
         ├── dsh-market.provenance.json
         └── spritesheet.webp
-```
 
 ## 插件清单（web-profile/package.json dependencies）
 
