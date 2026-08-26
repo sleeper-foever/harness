@@ -3,21 +3,23 @@
   "id": "yingbao",
   "displayName": "萤宝",
   "description": "基于用户提供的二次元插画制作的自定义桌面宠物，idle 呼吸浮动动画。",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "sleeper-foever",
   "license": "MIT",
   "renderer": "frames2d",
   "frames2d": {
     "dir": "frames",
-    "defaultFrameMs": 500,
+    "defaultFrameMs": 450,
     "tracks": {
       "idle": {
         "frames": [
-          "idle_0_500.webp",
-          "idle_1_700.webp",
-          "idle_2_700.webp",
-          "idle_3_700.webp"
+          "idle_0_450.webp",
+          "idle_1_500.webp",
+          "idle_2_500.webp",
+          "idle_3_450.webp",
+          "idle_4_450.webp"
         ],
+        "frameMs": [450, 500, 500, 450, 450],
         "loop": true
       }
     },
